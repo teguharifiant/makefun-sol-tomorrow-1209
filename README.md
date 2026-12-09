@@ -10,15 +10,15 @@ One sentence, one exact SOL/USD call for tomorrow, one catalyst. Entry for the
 
 ## The call
 
-> SOL prints $65.00 on Dec 10 as shorts who piled in below $60 scramble to cover after the bounce off $58.54, squeezing price through the $62.64 high.
+> SOL hits $64.50 on Dec 10 as dip-buyers who defended the $58.54 low after a 12% weekly slide keep bidding, squeezing shorts above the $62.64 high.
 
 ## Why this call
 
 On the evening of Dec 9, 2026 (WIB), SOL traded near $61.80–$62.15, up about
 3% on the day, with a 24-hour range of $58.54–$62.64 after sliding roughly 12%
-over the previous week. The bounce off the $58.54 low is read here as a short
-squeeze: traders who sold below $60 are forced to buy back, and that covering
-flow pushes the price through the $62.64 high toward $65.00 on Dec 10.
+over the previous week. The dip-buyers who defended the $58.54 low keep
+bidding, and that continued buying squeezes shorts above the $62.64 high
+toward $64.50 on Dec 10.
 
 ## How to run
 
@@ -29,7 +29,7 @@ node main.ts
 This writes the single-sentence call to `/output/entry.txt` (or to
 `$OUTPUT_DIR/entry.txt` when that variable is set). The output is one line,
 under the 160-character gate, naming an exact price, the day (Dec 10), and a
-single catalyst (short covering after the bounce off $58.54).
+single catalyst (dip-buyers defending the $58.54 low).
 
 ## License
 
